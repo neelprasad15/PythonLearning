@@ -33,7 +33,7 @@ def show_results():
 
     #Metrics
     Marks = [stu['mark'] for stu in students]
-    Average = sum(Marks) / len(Marks)
+    Average = sum(Marks) // len(Marks)
     Highest = max(Marks)
     Lowest = min(Marks)
 
